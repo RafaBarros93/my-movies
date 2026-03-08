@@ -1,10 +1,6 @@
 import { Header } from "./components/Header";
-import {
-  BrowserRouter as Router,
-  Switch,
-  Route,
-  Link
-} from "react-router-dom";
+import { Footer } from "./components/Footer";
+import { BrowserRouter as Router, Switch, Route } from "react-router-dom";
 import { Home } from "./views/Home";
 import { About } from "./views/About";
 import { MovieDetail } from "./views/MovieDetail";
@@ -14,7 +10,6 @@ function App() {
     <div className="App">
       <Router>
         <Header />
-
         <Switch>
           <Route path="/about">
             <About />
@@ -26,6 +21,7 @@ function App() {
             <Home />
           </Route>
         </Switch>
+        <Footer />
       </Router>
     </div>
   );
